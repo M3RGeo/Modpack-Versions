@@ -1343,8 +1343,20 @@
   },
   "wildcore": {
    "name": "Wildcore",
-   "version": "0.33.0",
+   "version": "0.34.0",
    "entries": [
+    {
+     "version": "0.34.0",
+     "date": "2026-12-14",
+     "title": "Changelogs online",
+     "new": [
+      "What's new now downloads the latest changelogs at launch, so you see every mod's newest version even before you have it",
+      "Mods older than the newest version get an arrow, an 'Update available' line and their missing versions marked NOT INSTALLED; the title button shows 'Updates (n)'"
+     ],
+     "changed": [
+      "Offline, the changelogs inside the jars (or the last download) are shown as before; turn the check off in config/m3rgecore-online.properties"
+     ]
+    },
     {
      "version": "0.33.0",
      "date": "2026-12-14",
