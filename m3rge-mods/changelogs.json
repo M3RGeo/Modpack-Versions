@@ -1,0 +1,1663 @@
+{
+ "format": 1,
+ "generated": "2026-12-14",
+ "mods": {
+  "abode": {
+   "name": "Abode",
+   "version": "0.3.0",
+   "entries": [
+    {
+     "version": "0.3.0",
+     "date": "2026-12-09",
+     "fixed": [
+      "Furniture turns with the building when a house is placed rotated (shelves no longer face the wall)"
+     ]
+    },
+    {
+     "version": "0.2.0",
+     "date": "2026-12-08",
+     "title": "A home for everyone",
+     "new": [
+      "16 furniture sets: Rustic, Noble, Modern, Hillside, Elderwood, Stonehall, Warcamp, Longhall, Sunbaked, Brasswork, Tidecraft, Ashwood, Rootwood, Arcane, Farmhouse and Dragonkeeper",
+      "18 pieces in each set: chair, stool, bench, sofa, table, desk, cabinet, drawers, wardrobe, shelf, bed, rug, curtain, lamp, wall lamp, chandelier, candle stand and fireplace",
+      "Use any dye on a piece to recolour its cushions, sheets, curtains or rug",
+      "Beds are real beds; shelves show four items; desks, drawers and wardrobes store things; curtains open and close; fireplaces glow and smoke",
+      "Carpenter's Bench (planks + iron): cut any piece from its set's material - the stonecutter works too",
+      "Pattern Book and a Homes chapter in the Chronicle"
+     ],
+     "changed": [
+      "Furniture is now made in the Carpenter's Bench or a stonecutter instead of the crafting table"
+     ]
+    },
+    {
+     "version": "0.1.0",
+     "date": "2026-12-07",
+     "title": "Furniture",
+     "new": [
+      "Three furniture sets - Rustic (oak), Noble (dark oak and red) and Modern (white and grey) - each with a chair, bench, table, cabinet and lamp.",
+      "Sit on chairs and benches (use them; sneak to stand up). Cabinets hold 18 stacks. Lamps light up and switch on and off when used."
+     ]
+    }
+   ]
+  },
+  "alembic": {
+   "name": "Alembic",
+   "version": "0.5.0",
+   "entries": [
+    {
+     "version": "0.5.0",
+     "date": "2026-12-14",
+     "title": "The genome",
+     "new": [
+      "Six new paths: Dragonheart, Seer, Umbral, Warden, Tidecaller and Hollow (with Blight)",
+      "Minor serums (Troll Blood, Bear Strength, Cat Eye, Gill) sit in serum slots beside your path",
+      "Microscope: find genes in analysed DNA; gene treatments give small changes for good",
+      "Characteristics: the top serums need one - dropped by great beasts and after a feral form",
+      "Losing control turns you feral for a minute; press O to see your genome"
+     ],
+     "changed": [
+      "Serum quality now makes each step's powers stronger; the Ley Sage path restores mana"
+     ]
+    },
+    {
+     "version": "0.4.0",
+     "date": "2026-12-14",
+     "title": "The lab and serum paths",
+     "new": [
+      "Sampling Kit: take DNA from any creature (needs a glass bottle)",
+      "DNA Analyser: reads a sample's strands (wild, fierce, sea...); also takes Prehistoric DNA samples and Berk DNA orbs",
+      "Assay Table: make serums from analysed DNA and reagents; quicksilver and spectral salt make them refined or pure",
+      "Two serum paths of nine steps: Beastblood and Ley Sage. Drink, digest by practice, then the next step",
+      "Instability bar: whispers above 60, lose control at 100 and fall back a step",
+      "Purging Elixir wipes your path; /alembic path shows where you are",
+      "Journal pages for the lab and both paths"
+     ]
+    },
+    {
+     "version": "0.3.0",
+     "date": "2026-12-14",
+     "title": "Herbs, salts and the alchemist's chain",
+     "new": [
+      "15 wild herbs grow in the world - feverfew, yarrow, mugwort, celandine, verbena, wolfsbane, arenaria, mandrake, nightshade, ginseng, aloe, comfrey, and the rare kingsbalm, chimeroot (glows) and gravebell. Each is an ingredient with three aspects.",
+      "Flowers are ingredients now, and so are bone, Gold Leaf (three gold nuggets), Silver Dust (from Armoury silver) and Phoenix Ash.",
+      "Other mods' treasures are ingredients when those mods are installed: ectoplasm (Arcana), Night and Light Fury scales (Berk), phoenix feathers, jackalope antlers, beholder eyes, shadow essence, the Nemean pelt (Mythic Wilds).",
+      "The alchemist's chain: the Calcination Oven burns matter to five salts, the Distiller draws Quicksilver and the Sulfur of a precious thing, and the Incubator grows a Sulfur back into two of it.",
+      "Alchemist's Journal (book + glass bottle + any herb): herbs, the chain and every formula, filling in as you pick, taste and brew.",
+      "Three new formulae from the new herbs: Full Moon, Maribor Forest and Black Blood."
+     ],
+     "changed": [
+      "Aspects you have learned show on an ingredient's tooltip."
+     ]
+    },
+    {
+     "version": "0.2.0",
+     "date": "2026-12-08",
+     "title": "Witcher potions",
+     "new": [
+      "Formulae: eight fixed three-ingredient recipes brew Witcher potions - Swallow, Cat, Thunderbolt, Tawny Owl, Blizzard, Golden Oriole, White Raffard's Decoction and White Honey.",
+      "Toxicity: strong potions are toxic; you can't drink past 100. It drains over time; White Honey clears it."
+     ],
+     "fixed": [
+      "Drinking a potion while looking at the Alembic no longer feeds it into the Alembic."
+     ]
+    },
+    {
+     "version": "0.1.0",
+     "date": "2026-12-07",
+     "title": "Alchemy",
+     "new": [
+      "The Alembic (copper, glass and a brewing stand): drop in two or three ingredients and use it with an empty hand (you'll need a glass bottle) - the brew carries every property they share, stronger when all three share one.",
+      "Every ingredient hides three properties. Sneak-use one on the Alembic to taste it and learn the next - careful, some bite. Brewing teaches you what worked.",
+      "Add gunpowder for a splash brew, dragon's breath for a lingering one.",
+      "20 ingredients to start: sugar, feathers, spider eyes, blaze powder, ghast tears, glowstone, berries and more."
+     ]
+    }
+   ]
+  },
+  "arcana": {
+   "name": "Arcana",
+   "version": "0.11.0",
+   "entries": [
+    {
+     "version": "0.11.0",
+     "date": "2026-12-14",
+     "title": "Self",
+     "new": [
+      "Your spells and mana show on the Self page (K)"
+     ]
+    },
+    {
+     "version": "0.10.0",
+     "date": "2026-12-13",
+     "title": "Chalk rituals",
+     "new": [
+      "Chalk and the Ritual Bowl: draw a circle, fill the bowl, and perform a rite - your grimoire lists them",
+      "Seven rites: Vigor, the Night Eye, the Swift Wind, the Deep Well (lasting gifts, three at most), the Restless Dead (ectoplasm), Sundering, and Ascension",
+      "Circles are written in the Old Tongue - you need a rite's words to perform it (with Runecraft)",
+      "Some rites ask for a life, the day or night, or a ley river; the Rite of Ascension raises a grimoire at 100 % to Ascended (spells a fifth cheaper)"
+     ]
+    },
+    {
+     "version": "0.9.0",
+     "date": "2026-12-13",
+     "title": "Your own grimoire",
+     "new": [
+      "A grimoire binds to you the first time you open it and learns the magic you use most",
+      "School affinity: cast a school to raise it; your people, calling and deeds give a head start. Sneak-use the book to read it",
+      "Stages: Attuned (spells cost less), Bound (new cover, faster casting), Awakened (the book glows)",
+      "Seven signature spells - Sunflare, Winter's Grasp, Thunderhead, Mountain's Heart, Comet, Wildgrowth, Exsanguinate - held only by an Awakened grimoire"
+     ],
+     "changed": [
+      "Once a school is Bound, other schools cost a little more (unless a second school is Bound too)",
+      "Dragon Tablets also teach a word of the Old Tongue (with Runecraft)"
+     ]
+    },
+    {
+     "version": "0.8.0",
+     "date": "2026-12-13",
+     "title": "Ritualism",
+     "new": [
+      "Blood altar rituals and absorbed dragon souls now level Mastery's Ritualism skill."
+     ]
+    },
+    {
+     "version": "0.7.2",
+     "date": "2026-12-13",
+     "new": [
+      "Arcana remembers which schools of magic you cast; they shape your Soulprint (/soul) and are the start of your grimoire."
+     ]
+    },
+    {
+     "version": "0.7.1",
+     "date": "2026-12-13",
+     "fixed": [
+      "The mana orb now moves in creative too: spells still never fail there, but they drain the orb so you can see what they cost (it looked stuck at 100%)."
+     ]
+    },
+    {
+     "version": "0.7.0",
+     "date": "2026-12-09",
+     "new": [
+      "Grimoire: a Controls page (spell wheel, casting, shouts)"
+     ]
+    },
+    {
+     "version": "0.6.1",
+     "date": "2026-12-08",
+     "title": "The Old Tongue",
+     "new": [
+      "A Magic chapter in the Chronicle"
+     ],
+     "changed": [
+      "Dragon shouts are now in the Old Tongue, with new names and words: Wallbreaker, Emberbreath, Rimebreath, Galestride, Mistform, Wingbreaker, Skyclear and Stormcrown"
+     ]
+    },
+    {
+     "version": "0.6.0",
+     "date": "2026-12-08",
+     "title": "The Thu'um",
+     "new": [
+      "Dragon shouts (Elder Scrolls): Unrelenting Force, Fire Breath, Frost Breath, Whirlwind Sprint, Become Ethereal, Dragonrend, Clear Skies and Storm Call",
+      "Shout with the new shout key (Z). Shouts cost no mana, but your voice must rest between them, and everyone nearby hears the words",
+      "Learn shouts from Dragon Tablets in old chests, or by slaying a dragon and absorbing its soul"
+     ]
+    },
+    {
+     "version": "0.5.0",
+     "date": "2026-12-08",
+     "title": "Witcher signs",
+     "new": [
+      "Five Witcher signs: Aard (throw back), Igni (flame cone), Yrden (a circle that holds monsters), Quen (shield), Axii (turn a monster on another). Taught to Witchers."
+     ]
+    },
+    {
+     "version": "0.4.0",
+     "date": "2026-12-07",
+     "title": "Mana orb and magic shields",
+     "new": [
+      "The Ley Ward is now a magic shield for everyone near it. Linked with a Nova Aegis Projector it becomes an omni shield and its strikes hit twice as hard."
+     ],
+     "changed": [
+      "Mana is now a glowing orb beside the hotbar instead of a bar."
+     ]
+    },
+    {
+     "version": "0.3.1",
+     "date": "2026-12-07",
+     "changed": [
+      "Other mods can add mana (Kindred's Arcane Surge and Blood Rite)"
+     ]
+    },
+    {
+     "version": "0.3.0",
+     "date": "2026-12-07",
+     "title": "Elemental and primal magic",
+     "new": [
+      "Schools: fire, frost, storm and earth; nature and starlight; and blood magic, paid with your own health when mana runs short",
+      "8 new spells: Chain Lightning, Stone Skin, Starfall, Entangle, Bloom, Blood Price, Hemorrhage, Crimson Pact (Arcane Bolt is now Star Bolt)",
+      "The sky matters: the moon phase, day or night, the weather and the night's ruling constellation make each school stronger or weaker",
+      "Ley rivers wind across the Overworld; where two cross is a wellspring. Faster mana and stronger spells on them",
+      "Ley Ward: on a wellspring it shields everyone nearby from magic and strikes monsters with starlight. Blood Altar: deaths nearby fill it with life you can draw as mana",
+      "Learn spells from spell pages found in old chests and delves; Diviner's Rod finds ley rivers and reads the sky; the Grimoire explains it all"
+     ]
+    },
+    {
+     "version": "0.2.0",
+     "date": "2026-12-07",
+     "title": "Spell wheel",
+     "new": [
+      "Spell wheel: hold C, point at a spell, let go (or tap C and click). /spells opens it too",
+      "While holding a wand: your spell's icon, name and cost beside the hotbar, and a bigger mana bar with the number",
+      "Each spell has its own icon"
+     ]
+    },
+    {
+     "version": "0.1.0",
+     "date": "2026-12-07",
+     "title": "Magic",
+     "new": [
+      "Mana: 100 points that refill over time - five times faster near a Mana Font. A blue bar shows above your experience while it isn't full.",
+      "The Wand (stick, amethyst, gold): use it to cast, sneak-use to pick the next spell.",
+      "Six spells to start: Arcane Bolt, Ember Bolt, Frost Lance, Mend, Blink and Wisp Light - plus Ward."
+     ]
+    }
+   ]
+  },
+  "armoury": {
+   "name": "Armoury",
+   "version": "0.4.1",
+   "entries": [
+    {
+     "version": "0.4.1",
+     "date": "2026-12-08",
+     "title": "Legends of Myrrhaven",
+     "new": [
+      "A Legends chapter in the Chronicle"
+     ],
+     "changed": [
+      "Legendary gear has new names: Wardlight, Stormbrand, Grimcleaver, the Flame Reforged, Daybringer, the Ruinblade, Rimecleft, the Whimstaff, the Sovereign Ring, the Starsilver Shirt and Voidforged armour"
+     ]
+    },
+    {
+     "version": "0.4.0",
+     "date": "2026-12-08",
+     "title": "Legends of Middle-earth and Tamriel",
+     "new": [
+      "Famous gear found in chests: Sting, Glamdring and Orcrist (glow blue near orcs and spiders), Andúril, the Mithril Shirt and the One Ring (Lord of the Rings)",
+      "Dawnbreaker, Mehrunes' Razor, Chillrend, the Wabbajack and Daedric armour (Elder Scrolls) - Daedric armour is netherite upgraded with a Daedra Heart at the smithing table",
+      "Wearing the One Ring makes you invisible and monsters lose you, but the Eye searches for you and Ringwraiths ride out"
+     ],
+     "fixed": [
+      "Brigandine armour can now be enchanted at a table / anvil like other armour"
+     ]
+    },
+    {
+     "version": "0.3.0",
+     "date": "2026-12-08",
+     "title": "Silver and oils (The Witcher)",
+     "new": [
+      "Silver Sword and Silver Ingots: silver hits monsters much harder (not ogroids - steel for those, and people shrug it off).",
+      "Blade oils for nine kinds of monster: carry one onto a weapon and right-click; +50% against that kind for 30 hits.",
+      "The Hunter's Bestiary: every monster you meet and kill, with its weakness."
+     ]
+    },
+    {
+     "version": "0.2.0",
+     "date": "2026-12-07",
+     "title": "Rarities and growth",
+     "new": [
+      "Weapons and armour from chests, delves and fishing can be Uncommon, Rare, Epic or Legendary, with 1-4 affixes (Vicious, Swift, Vampiric, Frost, Flaming, Thundering, Sturdy, Vital, Fleet, Thorned...) - vanilla gear too",
+      "Gear grows: weapons gain experience from kills, armour from hits taken; up to level 10, with a new affix at levels 3, 6 and 9",
+      "Armourer's Bench: reforge what you hold for emeralds and levels - new affixes, and sometimes a better rarity"
+     ]
+    },
+    {
+     "version": "0.1.0",
+     "date": "2026-12-07",
+     "title": "The Armoury",
+     "new": [
+      "Five weapons in iron and diamond, each with its own feel: the Longsword (reach), War Hammer (heavy, slow), Spear (long reach), Dagger (fast, close) and Halberd (heavy with reach).",
+      "With Clash installed they fight with their own movesets.",
+      "Brigandine armour: riveted plates in cloth - tougher than iron, still light."
+     ]
+    }
+   ]
+  },
+  "bazaar": {
+   "name": "Bazaar",
+   "version": "0.2.0",
+   "entries": [
+    {
+     "version": "0.2.0",
+     "date": "2026-12-08",
+     "title": "Monster hunts",
+     "new": [
+      "Monster hunts on the Bounty Board: track a named beast (Drowner Matriarch, Ghoul Alpha, Arachas Queen, Noonwraith, Grave Hag, Fiend) to its lair, kill it, take the trophy."
+     ]
+    },
+    {
+     "version": "0.1.0",
+     "date": "2026-12-07",
+     "title": "Coins and trade",
+     "new": [
+      "Coins (copper, silver, gold) and a purse: coins you walk over go straight in, use coin items to deposit them, /purse withdraw <n> to take some out, /pay <player> <n> to pay someone. Your purse is safe when you die.",
+      "Trading Post: buy supplies and sell your crops, ores and mob drops. Prices react to supply - flood the market and it pays less; prices recover over time.",
+      "Bounty Board: five new contracts every day - hunt, mine, deliver goods or beat delve wardens - for coins. Hold up to three at once.",
+      "Market Stall: stock it, set a price with /stall price, and other players buy from it - the money goes straight to your purse.",
+      "Hostile mobs sometimes drop a few coins, and delves pay coins for wardens and chests (with Expedition)."
+     ]
+    }
+   ]
+  },
+  "berkarsenal": {
+   "name": "Berk Arsenal",
+   "version": "1.1.1",
+   "entries": [
+    {
+     "version": "1.1.1",
+     "date": "2026-12-07",
+     "changed": [
+      "Its changes now show in the \"What's new\" screen (part of Wildcore 0.13)."
+     ]
+    },
+    {
+     "version": "1.1.0",
+     "date": "2026-12-05",
+     "title": "Berk Arsenal",
+     "changed": [
+      "Weapons, armour and dragon-hunter content for Berk Expanded, now on AzureLib."
+     ]
+    }
+   ]
+  },
+  "berkexpanded": {
+   "name": "Berk Expanded",
+   "version": "1.12.0",
+   "entries": [
+    {
+     "version": "1.12.0",
+     "date": "2026-12-13",
+     "title": "The Dragon Eye on the shared guide",
+     "changed": [
+      "The Dragon Eye now uses the same guide screen as the other mods' guides: still a flickering projection, one tab per class (locked until you fit its lens), silhouettes until seen, Find nest, Challenge and Guide buttons",
+      "Your old Eye discoveries move over automatically the first time you join"
+     ]
+    },
+    {
+     "version": "1.11.0",
+     "date": "2026-12-13",
+     "title": "Sled season",
+     "new": [
+      "Dragon Sled: craft it (planks + iron), crouch with a lead to hitch it to your grown dragon, and it gets pulled along behind - two seats, faster on snow and ice"
+     ]
+    },
+    {
+     "version": "1.10.0",
+     "date": "2026-12-13",
+     "title": "Safer fire",
+     "new": [
+      "Server owners can limit where dragon fire blasts break blocks (breathBreaksBlocks and breathGriefAreas in berkexpanded.json); outside those areas blasts still hurt and burn",
+      "/berkexpanded reload re-reads the config without a restart"
+     ]
+    },
+    {
+     "version": "1.9.0",
+     "date": "2026-12-09",
+     "new": [
+      "Codex: a Controls page listing every key and click"
+     ],
+     "changed": [
+      "Ground tricks are slower and smoother"
+     ],
+     "fixed": [
+      "Wild dragons fight much less: a dragon warns an intruder at most once every 45 s, the intruder usually backs off, a warning starts a fight 1 time in 12 (was 1 in 3), random rival fights are about 4x rarer and only one fight happens at a time nearby"
+     ]
+    },
+    {
+     "version": "1.8.3",
+     "date": "2026-12-07",
+     "fixed": [
+      "Speed Stingers no longer fly - they run and sting",
+      "Seashockers no longer fly - they swim (and breathe underwater)"
+     ]
+    },
+    {
+     "version": "1.8.2",
+     "date": "2026-12-07",
+     "changed": [
+      "Its changes now show in the \"What's new\" screen (part of Wildcore 0.13)."
+     ]
+    },
+    {
+     "version": "1.8.1",
+     "date": "2026-12-07",
+     "title": "Smoother dragon fights",
+     "changed": [
+      "Wild dragons chase what they fight in a much cheaper way: flying dragons head straight for their target, walking ones re-plan their route less often. Big dragon fights lag far less (about 4x less server time with every species around)."
+     ]
+    },
+    {
+     "version": "1.8.0",
+     "date": "2026-12-06",
+     "title": "Shared engine update",
+     "changed": [
+      "Temperament, trust, bonding, guard duty and dragon hitboxes now run on Wildcore 0.12, shared with the other creature mods. Same behaviour; a guard walking back to its post now also stops if it takes off."
+     ]
+    },
+    {
+     "version": "1.7.1",
+     "date": "2026-12-06",
+     "fixed": [
+      "A dragon already under a roof no longer walks off to another roofed spot when it rains."
+     ]
+    },
+    {
+     "version": "1.7.0",
+     "date": "2026-12-05",
+     "changed": [
+      "Hungry dragons find and eat dropped food using the shared Wildcore code."
+     ]
+    }
+   ]
+  },
+  "berkexpanded_resources": {
+   "name": "Berk Expanded Resources",
+   "version": "0.8.18",
+   "entries": [
+    {
+     "version": "0.8.18",
+     "date": "2026-12-07",
+     "changed": [
+      "Textures are stored more efficiently: the download is about half the size, with no visual change."
+     ]
+    }
+   ]
+  },
+  "blight": {
+   "name": "Blight",
+   "version": "0.1.2",
+   "entries": [
+    {
+     "version": "0.1.2",
+     "date": "2026-12-14",
+     "title": "Immunity",
+     "changed": [
+      "Anyone with spore immunity - from a race or a Hollow serum - is safe from infection"
+     ]
+    },
+    {
+     "version": "0.1.1",
+     "date": "2026-12-08",
+     "title": "The Pale Bloom",
+     "new": [
+      "Mycari players (Kindred) can't be infected, and the infected leave them alone unless attacked",
+      "A Pale Bloom chapter in the Chronicle"
+     ],
+     "changed": [
+      "The fungus is now called the Pale Bloom"
+     ]
+    },
+    {
+     "version": "0.1.0",
+     "date": "2026-12-08",
+     "new": [
+      "New mod Blight: Cordyceps infected (runners, stalkers, blind clickers that hunt by sound, spore-throwing bloaters), bites and spores that infect you, the Antifungal Serum, gas masks, scavenged crafting (health kits, shivs, Molotovs, nail bombs), night hordes, and listen mode (sneak and stand still)."
+     ]
+    }
+   ]
+  },
+  "bulwark": {
+   "name": "Bulwark",
+   "version": "0.1.0",
+   "entries": [
+    {
+     "version": "0.1.0",
+     "date": "2026-12-07",
+     "title": "Hold the line",
+     "new": [
+      "Siege Core: place it at your base. Some nights - or whenever someone blows a War Horn - waves of monsters march on it: Ghouls, Archers, Shield Bearers, Sappers, Shamans, Brutes, and a Warlord at the end.",
+      "Defences: Ballista (shoots monsters), Frost Totem (slows them), Flame and Spike Traps, Barricades and the Repair Pylon (heals the core).",
+      "Win and everyone who fought gets a share of the spoils and coins. Lose and the core cracks - repair it with iron."
+     ]
+    }
+   ]
+  },
+  "clash": {
+   "name": "Clash",
+   "version": "0.1.0",
+   "entries": [
+    {
+     "version": "0.1.0",
+     "date": "2026-12-07",
+     "title": "Our own combat - the light set",
+     "new": [
+      "Swords, axes, tridents and maces swing in arcs: one swing can hit several enemies in front of you, and the swings chain into combos (sword: right, left, stab).",
+      "Dodge (Left Alt): a quick hop the way you're moving; hits miss you for a moment.",
+      "Slide: crouch while sprinting for a burst forward.",
+      "Guard with a sword (hold right-click): blows from in front lose most of their damage. Guard just as the blow lands to parry - no damage, and the attacker staggers.",
+      "Weapons and fighting styles are data files, so other mods' weapons (and ours) can get their own movesets."
+     ]
+    }
+   ]
+  },
+  "cornerstone": {
+   "name": "Cornerstone",
+   "version": "0.3.0",
+   "entries": [
+    {
+     "version": "0.3.0",
+     "date": "2026-12-09",
+     "fixed": [
+      "No more gap between the walls and the roof on 20 buildings"
+     ]
+    },
+    {
+     "version": "0.2.0",
+     "date": "2026-12-08",
+     "title": "Village homes",
+     "new": [
+      "17 new buildings in a new Village Homes tab: hill burrows, a treehouse, an elderwood hall, stone huts, a stonehall, frost huts, a longhall, sun and courtyard houses, a brass cottage, a stilt hut, a barrow house, a root home, a cap house, a crag house, war tents, a village well and a fire pit.",
+      "Copper roofs (bright or weathered)."
+     ]
+    },
+    {
+     "version": "0.1.0",
+     "date": "2026-12-08",
+     "title": "Ready-made buildings",
+     "new": [
+      "New mod Cornerstone: craft a Drafting Table (paper, lapis, logs, crafting table) and pick from 27 buildings - cottages to manors, barns, paddocks, greenhouses, a chicken coop, dragon roosts, a dragon cave and stable, arcane towers, an observatory, an alchemy lab, a smithy, a workshop, a tavern kitchen, an infirmary, a market stall, a watchtower, a rune shrine and a Ringway shrine.",
+      "Choose the wood, stone, roof, glass colour, cloth colour and furniture set of each building; the table shows what it costs from your inventory and the chests touching it.",
+      "Use the Building Plan on the ground: an outline shows where it goes, the front faces you, and it rises a few hundred blocks at a time. Undo within 60 seconds to get the plan back.",
+      "Buildings use Abode furniture and blocks from other mods (Farmer's Delight, Hearth, Nova, Berk dragons...) when they are installed, and plain blocks when not."
+     ]
+    }
+   ]
+  },
+  "emberworks": {
+   "name": "Emberworks",
+   "version": "0.2.1",
+   "entries": [
+    {
+     "version": "0.2.1",
+     "date": "2026-12-07",
+     "fixed": [
+      "Works without FTB Quests: the Reborn Energy library now comes inside the mod"
+     ]
+    },
+    {
+     "version": "0.2.0",
+     "date": "2026-12-07",
+     "new": [
+      "Ember Dynamo: burns Ember Shards into power (Reborn Energy) for Nova's machines and other tech in the pack."
+     ]
+    },
+    {
+     "version": "0.1.0",
+     "date": "2026-12-07",
+     "title": "Embers",
+     "new": [
+      "Ember Ore glows in the stone and deepslate below sea level; mine it for Ember Shards.",
+      "Ember Kiln: smelts like a furnace, four times as fast on Ember Shards (one shard smelts 16 items); coal works too. Load it by hand or with hoppers (top in, sides fuel, bottom out).",
+      "Bellows: put one beside a kiln to double its speed."
+     ]
+    }
+   ]
+  },
+  "expedition": {
+   "name": "Expedition",
+   "version": "0.10.0",
+   "entries": [
+    {
+     "version": "0.10.0",
+     "date": "2026-12-13",
+     "title": "Shared power",
+     "changed": [
+      "Delves and rifts now read Wildcore's shared player power (same number as the new mob scaling)."
+     ]
+    },
+    {
+     "version": "0.9.0",
+     "date": "2026-12-09",
+     "new": [
+      "Delver's Log: a Controls page (party, ping, System window, Arise keys)"
+     ],
+     "fixed": [
+      "Twin wardens: the boss bar now says x2, and when one falls you're told its twin still stands",
+      "Delve zombies no longer call in reinforcements"
+     ]
+    },
+    {
+     "version": "0.8.0",
+     "date": "2026-12-07",
+     "title": "Hunters (Solo Leveling)",
+     "new": [
+      "Hunter ranks: your delver rank is now your Hunter rank (E to S+), announced by the System.",
+      "The System window (Y or /hunter): your name, rank, level, race and class, the Daily Quest and your shadow army.",
+      "Daily Quest: three tasks a day sized by your rank (run, defeat monsters, and mine / jump / swim / clear a delve). Finish them for a full recovery, coins and Hunter points; keep your streak going.",
+      "Arise: from Hunter rank C, kill a monster and press G within 10 s to raise it as a shadow soldier. Bosses get three tries. Shadows follow you, fight for you, never hurt players or pets, and return to your shadow when they fall."
+     ]
+    },
+    {
+     "version": "0.7.0",
+     "date": "2026-12-07",
+     "title": "World bosses",
+     "new": [
+      "Boss Altar: offer a wither skeleton skull, zombie head, fermented spider eye, netherite scrap (or, with Mythic Wilds, a gold block) to call a giant world boss - the Hollow King, Grave Titan, Brood Queen, Ashen Colossus or Elder Mane",
+      "Bosses slam, leap, pull, roar, call minions or rain fire, and enrage at half health; they grow stronger for every player nearby",
+      "Everyone who helped gets spoils (more for a bigger share), coins and combat XP"
+     ]
+    },
+    {
+     "version": "0.6.0",
+     "date": "2026-12-07",
+     "title": "Rifts and ranks",
+     "new": [
+      "Rifts: ranked gates (E to S+) tear open near you now and then - Treasure, Elite, Warden or Red ones too. Leave one for 30 minutes and it breaks, letting its monsters out",
+      "Rift Tracker (compass, amethyst, ender pearl) points to the nearest rift",
+      "Every delve has a rank, modifiers (swift, armoured, giants, lurkers, gold rush...) and a death rule (Rescue, Drop or Hardcore)",
+      "Wardens grow enraged and then desperate as they weaken; from rank B, twin wardens",
+      "Feats (untouched, swift clear, every secret) and your own delver rank: /delve rank",
+      "A delve panel on screen (rank, modifiers, rooms, secrets, time), and pings: press ` or /ping to mark a spot for your party"
+     ]
+    },
+    {
+     "version": "0.5.0",
+     "date": "2026-12-07",
+     "title": "More delves, more surprises",
+     "new": [
+      "New delves for pack mods: Feral Hatchery (Jurassic Saga) and Scrap Foundry (Robot Legion) - only when those mods are installed - plus the Plague Catacomb, a zombie-packed tuff warren.",
+      "Lever puzzles: set the levers so all three lamps burn - solving one also opens the delve's sealed passages.",
+      "Spike traps: dripstone tiles that push up spikes in a steady rhythm.",
+      "Rooms come in more shapes (knee-deep flooded halls, raised daises), some are ambushes that only spring when you reach the middle, and some come in two waves."
+     ],
+     "changed": [
+      "Nothing but a delver can break a delve: block-breaking mobs and explosions leave its walls alone."
+     ]
+    },
+    {
+     "version": "0.4.1",
+     "date": "2026-12-07",
+     "new": [
+      "With the Bazaar economy installed, delves pay coins: wardens, chests, caches, secret rooms, puzzles and elites - more in harder and deeper delves."
+     ],
+     "fixed": [
+      "Delve Gates can be mined with a pickaxe again."
+     ]
+    },
+    {
+     "version": "0.4.0",
+     "date": "2026-12-07",
+     "title": "Traps, puzzles and elites",
+     "new": [
+      "Traps in corridors and rooms: arrow plates and poison plates (sneak across to stay safe), magma vents that breathe fire in bursts, and cracked ceilings that drop rocks. Break a plate or vent to disarm it.",
+      "Puzzle rooms with a reward chest: light all the lamps (each one flips its neighbours), walk the pads in the order they light up, or answer an altar's riddle by offering the right item.",
+      "Elites: glowing, named mini-bosses with gifts like vampiric, frost, summoner, explosive or swift. They show up more in harder delves, and their room leaves an extra chest."
+     ]
+    },
+    {
+     "version": "0.3.0",
+     "date": "2026-12-07",
+     "title": "Living delves",
+     "new": [
+      "Natural Delve Gates: small ruined shrines with a gate turn up across the Overworld (surface and caves), the Nether and the End.",
+      "Eight new delves: Hollow Spire (End), Drowned Grotto (beaches), Overgrown Temple (jungles, swamps), Sculk Hollow (deep dark) - plus Shadow Warren, Beast Den and Infernal Kennel with Mythic Wilds, and Fossil Pit with Prehistoric Expanded. Delves for mods you don't have never appear.",
+      "Delves are alive: every layout is new (never repeated), rooms come in many shapes and sizes, extra routes loop around, and sealed passages open as you clear rooms.",
+      "Secrets: break cracked walls to find secret rooms with richer chests, and odd floor tiles that hide buried caches. Ores grow in the walls and pillars - rarer ones in harder delves."
+     ],
+     "changed": [
+      "Delves now read your gear, enchantments, health, experience and skill levels (and party size): stronger delvers meet more, better-armed guards and tougher wardens, and find richer loot."
+     ]
+    },
+    {
+     "version": "0.2.0",
+     "date": "2026-12-07",
+     "title": "Delves",
+     "new": [
+      "Delve Gates: craft one (chiseled stone bricks, gold, an eye of ender) and use it to open a dungeon of your own - your party members within 16 blocks come along.",
+      "Four delves so far - Sunken Crypt, Sand Tomb, Rime Vault and Cinder Keep - picked by where the gate stands. Every delve is laid out fresh.",
+      "Rooms seal until their guards fall; the warden in the great hall grows stronger for every delver; every player rolls their own loot from each chest.",
+      "Endless delves (sneak + use the gate): floor after floor, a boon from each warden - but fall once and your run is over.",
+      "You keep your inventory if you die in a delve. The Delver's Log (book + flint) tracks the delves, wardens and boons you've found."
+     ]
+    },
+    {
+     "version": "0.1.0",
+     "date": "2026-12-07",
+     "title": "Parties",
+     "new": [
+      "Parties: /party create, invite, accept, leave, kick, promote, disband - or the party screen (P).",
+      "Party HUD: your party's health, distance and direction, top left.",
+      "No friendly fire between party members or against their pets (leader can switch it on with /party ff).",
+      "Ready checks, party chat (/pc), and teleport to your leader (every 10 minutes).",
+      "Party members within 48 blocks share a quarter of each other's skill XP (Mastery)."
+     ]
+    }
+   ]
+  },
+  "fauna": {
+   "name": "Fauna",
+   "version": "0.2.0",
+   "entries": [
+    {
+     "version": "0.2.0",
+     "date": "2026-12-14",
+     "title": "Birds, critters and sea life",
+     "new": [
+      "15 new animals: owl, eagle, steppe eagle, ferruginous hawk, magpie, meadowlark, butterfly, firefly, grasshopper, darkling beetle, scorpion, steppe viper, jellyfish, shark and orca",
+      "Birds fly and never take fall damage; eagles and hawks can be tamed with rabbit or chicken",
+      "Sea animals live in the ocean and dry out on land; jellyfish sting what bumps into them; sharks and orcas hunt fish",
+      "Fireflies glow and come out at night"
+     ]
+    },
+    {
+     "version": "0.1.0",
+     "date": "2026-12-14",
+     "title": "Into the wild",
+     "new": [
+      "21 real-world animals: deer, wild boars, bears, raccoons, otters, beavers, meerkats, ducks, flamingos, crabs, crocodiles, panthers, gorillas, snakes, bison, saiga, coyotes, marmots, servals, jackrabbits and moles",
+      "Babies (most with their own model), herds, grazing, thirst and drinking, shy animals that run from you, predators that hunt smaller animals",
+      "Raccoons, otters, meerkats, coyotes and servals can be tamed with their food - and then level up as Wildcore companions",
+      "Every animal is in the Field Journal"
+     ]
+    }
+   ]
+  },
+  "gatenet": {
+   "name": "Gatenet",
+   "version": "0.1.1",
+   "entries": [
+    {
+     "version": "0.1.1",
+     "date": "2026-12-08",
+     "title": "The Ringways",
+     "new": [
+      "A Ringways chapter in the Chronicle"
+     ],
+     "changed": [
+      "The gates are now Ringways (dialled with a Ringway Dial); the gate worlds are Sahrun and Velkarre"
+     ]
+    },
+    {
+     "version": "0.1.0",
+     "date": "2026-12-08",
+     "new": [
+      "New mod Gatenet: build a Stargate and a Dial Home Device, dial seven-glyph addresses, step through the event horizon (mind the kawoosh), fit an iris, and find cartouches that lead to the gate worlds Abydos and Chulak."
+     ]
+    }
+   ]
+  },
+  "hamlets": {
+   "name": "Hamlets",
+   "version": "0.3.0",
+   "entries": [
+    {
+     "version": "0.3.0",
+     "date": "2026-12-08",
+     "title": "Folk of many peoples",
+     "new": [
+      "Settlers now wear many different faces and clothes (134 folk skins), picked to fit their people"
+     ],
+     "changed": [
+      "Hamlets is now GPL-3.0 (it uses Fabled Roots art)"
+     ]
+    },
+    {
+     "version": "0.2.0",
+     "date": "2026-12-08",
+     "title": "Village music",
+     "new": [
+      "Medieval and tavern music plays while you're near a village's settlers",
+      "Five more medieval adventure tracks join the overworld music",
+      "Config: config/hamlets.properties - village_music=false turns the village music off"
+     ]
+    },
+    {
+     "version": "0.1.0",
+     "date": "2026-12-08",
+     "title": "Villages of the peoples",
+     "new": [
+      "New mod Hamlets: small villages of 4-8 buildings in 16 styles - farmsteads, burrow villages, treehouse villages, stone halls, warcamps, longhalls, sun villages, brass villages, fishing and fen stilt villages, barrow villages, root villages, savanna camps, crag villages, mushroom villages and Ringway enclaves.",
+      "Each style grows only in its own kind of land (other mods' biomes too) and only when the mods it needs are installed; they are about as rare as vanilla villages.",
+      "Settlers live in them: each style has its own look, names, size and trades. With Kindred, your own people greet you as kin and give you a better price.",
+      "Each village style has a page in the Chronicle that fills in when you walk into one."
+     ]
+    }
+   ]
+  },
+  "hearth": {
+   "name": "Hearth",
+   "version": "0.3.0",
+   "entries": [
+    {
+     "version": "0.3.0",
+     "date": "2026-12-13",
+     "new": [
+      "Fruit drops from leaves: bananas, coconuts, mangoes and coffee beans from jungle trees, bananas from acacia, mangoes from mangrove, lemons from birch, peaches from cherry, vibrant apples from dark oak and (rarely) oranges from oak.",
+      "Juices, fruit mash and smoothies for the new fruit, made in the crafting grid (Reg's juicer, mortar and shaker cup recipes)."
+     ]
+    },
+    {
+     "version": "0.2.1",
+     "date": "2026-12-13",
+     "fixed": [
+      "Cat food and dog food give their bowl back; cottage cheese, granola, monster mash and yogurt no longer hand out a bowl they never used"
+     ]
+    },
+    {
+     "version": "0.2.0",
+     "date": "2026-12-08",
+     "title": "The pantry",
+     "new": [
+      "156 new foods, drinks and ingredients (burgers, pizza, sushi, curry, ramen, pies, cakes, donuts, ice cream, tea, juices...) with crafting and cooking recipes",
+      "Wild tomatoes drop from grass; dough, cheese, pasta, rice, salt and herbs are made from vanilla ingredients",
+      "Drinks are sipped and give the bottle back; soups and stews give the bowl back"
+     ]
+    },
+    {
+     "version": "0.1.0",
+     "date": "2026-12-07",
+     "title": "Nutrition and the Cooking Pot",
+     "new": [
+      "Nutrition: grains, proteins, produce and treats - four small bars above your hunger. They fade over time; keep all four up to be well fed (+2 max health, slow healing), let two run empty and you'll feel sluggish.",
+      "Cooking Pot (iron + cauldron): drop ingredients in, light a fire or campfire underneath, use it with an empty hand to cook. Sneak to take the ingredients back.",
+      "Six dishes to start: Vegetable Stew, Hunter's Stew, Fish Chowder, Porridge, Fruit Salad and Honey Cake.",
+      "/nutrition shows where you stand."
+     ]
+    }
+   ]
+  },
+  "ironsight": {
+   "name": "Ironsight",
+   "version": "0.2.0",
+   "entries": [
+    {
+     "version": "0.2.0",
+     "date": "2026-12-08",
+     "title": "Real gun sounds",
+     "new": [
+      "Every gun has its own firing and reload sounds (pistol, rifle, shotgun, musket, machine pistol)"
+     ],
+     "fixed": [
+      "Gun test no longer depends on which zombie kind spawns"
+     ]
+    },
+    {
+     "version": "0.1.0",
+     "date": "2026-12-07",
+     "title": "Guns",
+     "new": [
+      "Five guns: Flintlock Musket, Service Pistol, Bolt Rifle, Pump Shotgun and Machine Pistol (hold to fire). Crafted from iron, a tripwire hook and wood.",
+      "Use to fire, sneak-use to reload from ammo in your inventory. An ammo counter shows next to the crosshair.",
+      "Ammo is crafted from gunpowder plus copper or iron: musket balls, pistol rounds, rifle rounds, shotgun shells."
+     ]
+    }
+   ]
+  },
+  "kindred": {
+   "name": "Kindred",
+   "version": "0.9.0",
+   "entries": [
+    {
+     "version": "0.9.0",
+     "date": "2026-12-14",
+     "title": "Many shapes",
+     "new": [
+      "More form slots with Shifting (15, 30, 50); bind new shapes with a Binding Charm",
+      "Form wheel on J when you have more than one shape",
+      "Form abilities on U while shaped: pounce, hop, ram, dash and more",
+      "The werewolf curse - beware wolves under a full moon. A Moonward Tonic cures it",
+      "Self page on K: who you are, and your Soulprint as a star chart"
+     ],
+     "changed": [
+      "Traits from serums and treatments now work like race traits"
+     ]
+    },
+    {
+     "version": "0.8.0",
+     "date": "2026-12-14",
+     "title": "Awakening: your spirit creature",
+     "new": [
+      "Spirit Draught (glass bottle, 2 amethyst shards, rabbit's foot, glow ink sac): drink it after 10 XP levels or 15 skill levels to awaken",
+      "The game reads your Soulprint (race, class, skills, path, magic) and shows you your spirit creature in a vision - a Maren fisher may get a dolphin, a Warbred a wolf",
+      "Press J to take its shape and J again to return (/form shows yours)"
+     ]
+    },
+    {
+     "version": "0.7.0",
+     "date": "2026-12-13",
+     "new": [
+      "Races and classes now shape your Soulprint (/soul): a Maren leans to the sea, a Drakari to flame and sky, a rogue to cunning and shadow."
+     ]
+    },
+    {
+     "version": "0.6.0",
+     "date": "2026-12-08",
+     "title": "The peoples of Myrrhaven",
+     "new": [
+      "Seven new peoples: Eldroot (tree-folk), Hollowed (oath-bound shades), Cogwrights (tinkers), Drakari (dragon-blooded), Maren (sea-folk), Ringsworn (needs Gatenet) and Mycari (needs Blight)",
+      "The race screen picks a people first, then its lineage"
+     ],
+     "changed": [
+      "Races are now the peoples of Myrrhaven, with our own names: Humans (Freeholder, Frostborn, Crownlander, Veilblood, Sunstrider, Waywarden), Aelari (Starborn, Thornkin, Ashen), Durrim (Stonehold, Deepdelver), Burrowfolk, Gharak (Ironclan, Warbred, Gloomkin), Sarrin and Saurek",
+      "Your old race carries over to its new name automatically"
+     ]
+    },
+    {
+     "version": "0.5.0",
+     "date": "2026-12-08",
+     "title": "Peoples of Tamriel and Middle-earth",
+     "new": [
+      "Ten new races: Nord, Imperial, Breton, Redguard, High Elf, Wood Elf, Dark Elf, Khajiit and Argonian (Elder Scrolls), and the Dúnedain (Lord of the Rings)",
+      "New race gifts: Nords never freeze, Bretons take less magic damage, Redguards, Wood Elves and Argonians shrug off poison, Khajiit fight with claws, Argonians breathe and mine underwater, Dark Elves burn shorter"
+     ],
+     "changed": [
+      "The race screen shows two columns of races and where each people comes from"
+     ]
+    },
+    {
+     "version": "0.4.0",
+     "date": "2026-12-08",
+     "title": "Witcher",
+     "new": [
+      "New class: Witcher. Knows the five signs; Witcher Senses (U) gives night sight and makes nearby creatures glow."
+     ]
+    },
+    {
+     "version": "0.3.0",
+     "date": "2026-12-07",
+     "title": "Necromancer",
+     "new": [
+      "New class: Necromancer. Raise shadows from any Hunter rank (Expedition), +4 army size and better odds. Shadow Call (U) summons your shadows and fills nearby monsters with dread."
+     ]
+    },
+    {
+     "version": "0.2.0",
+     "date": "2026-12-07",
+     "title": "Classes",
+     "new": [
+      "After your race, choose a class: Warrior, Ranger, Rogue, Mage, Cleric or Warlock - each with its own strengths and skill XP rates",
+      "Every class has an ability on U: Battle Cry, Hunter's Mark, Vanish, Arcane Surge, Sanctuary or Blood Rite (cooldown shown by the hotbar). /class to choose later"
+     ]
+    },
+    {
+     "version": "0.1.0",
+     "date": "2026-12-07",
+     "title": "Races",
+     "new": [
+      "Choose your people when you first join: Human, Elf, Dwarf, Orc or Halfling. Each has its own size, strengths and weaknesses.",
+      "Races change how fast your skills level (Dwarves learn mining faster, Orcs combat, Halflings farming and cooking...).",
+      "Elves see at night outdoors, Dwarves see in the dark. Picked \"Later\"? Type /race to choose."
+     ]
+    }
+   ]
+  },
+  "mastery": {
+   "name": "Mastery",
+   "version": "0.7.0",
+   "entries": [
+    {
+     "version": "0.7.0",
+     "date": "2026-12-14",
+     "title": "Shifting",
+     "new": [
+      "New skill Shifting (with Kindred): time in your spirit creature's shape and hunting in it; higher levels make forms cost less hunger and let you change faster"
+     ]
+    },
+    {
+     "version": "0.6.0",
+     "date": "2026-12-14",
+     "title": "Skill gates",
+     "new": [
+      "Your skill levels now count for Alembic's serum paths"
+     ]
+    },
+    {
+     "version": "0.5.0",
+     "date": "2026-12-13",
+     "title": "Ritualism and Runelore",
+     "new": [
+      "New skill Ritualism (with Arcana): bleed on a blood altar, draw its vitae, sacrifice creatures near it, absorb dragon souls.",
+      "New skill Runelore (with Runecraft): learn runes and put them on your gear."
+     ]
+    },
+    {
+     "version": "0.4.0",
+     "date": "2026-12-13",
+     "new": [
+      "Your skills shape your Soulprint (/soul): fishing leans you to the sea, riding to the sky, mining to the earth.",
+      "New skills: Alchemy (with Alembic - brew to level it) and Spellcraft (with Arcana - cast to level it)."
+     ]
+    },
+    {
+     "version": "0.3.3",
+     "date": "2026-12-07",
+     "fixed": [
+      "Delving only shows when Expedition is installed"
+     ]
+    },
+    {
+     "version": "0.3.2",
+     "date": "2026-12-07",
+     "changed": [
+      "Your race can make some skills level faster or slower."
+     ]
+    },
+    {
+     "version": "0.3.1",
+     "date": "2026-12-07",
+     "changed": [
+      "Your total skill level now counts toward how hard delves get (Expedition)."
+     ]
+    },
+    {
+     "version": "0.3.0",
+     "date": "2026-12-07",
+     "new": [
+      "New skill: Delving - clear delve rooms, open their chests and beat their wardens (with the Expedition mod). Gives armour and luck."
+     ]
+    },
+    {
+     "version": "0.2.0",
+     "date": "2026-12-07",
+     "new": [
+      "Party members within 48 blocks get a quarter of the skill XP you earn (with the party mod)."
+     ]
+    },
+    {
+     "version": "0.1.0",
+     "date": "2026-12-07",
+     "title": "Skills",
+     "new": [
+      "Eight skills that level up as you play: Combat, Archery, Mining, Woodcutting, Farming, Fishing, Taming and Riding. Press K to see them.",
+      "Each level gives a small lasting bonus: harder hits, faster mining, more luck, more health, quicker movement...",
+      "Our other mods feed the skills too (riding dragons and mythical mounts, taming them, fighting with Clash) as they add support.",
+      "Skills are data files, so new skills and balance changes are easy."
+     ]
+    }
+   ]
+  },
+  "mythicwilds": {
+   "name": "Mythic Wilds",
+   "version": "0.15.0",
+   "entries": [
+    {
+     "version": "0.15.0",
+     "date": "2026-12-13",
+     "title": "Wings of every kind",
+     "new": [
+      "Phoenixes now come in four kinds: Fire (badlands), Soul (soul sand valleys), Frost (ice spikes, frozen peaks) and Storm (windswept savannas), each with its own look and powers",
+      "Butterflies and fae flutter between flowers: seven kinds by place and time of day",
+      "Butterfly Net: catch one while carrying a glass bottle to keep it in a jar; use the jar on a block to let it go (a freed fae heals you a little)"
+     ]
+    },
+    {
+     "version": "0.14.0",
+     "date": "2026-12-13",
+     "title": "Treats",
+     "new": [
+      "Mythic creatures take Wildcore's group treats: Meaty for griffins and drakes, Leafy for grazers, Shimmer for magical ones like the phoenix and unicorn"
+     ]
+    },
+    {
+     "version": "0.13.0",
+     "date": "2026-12-07",
+     "title": "Dragons of legend",
+     "new": [
+      "Five new dragons, all our own designs, in a new Dragons chapter of the Bestiary.",
+      "Wyvern (badlands, windswept hills): two legs, bat wings and a venomous bite. Tame with raw mutton; a fast flying mount.",
+      "Drake (badlands, deserts): a wingless dragon that breathes short blasts of fire. Tame with cooked meat; its rider shrugs off fire.",
+      "Wyrm (deep caves, very rare): a huge serpent that lies still until you come close, then shakes the ground. Can't be tamed.",
+      "Sea Serpent (open ocean): overturns boats and coils round swimmers. Can't be tamed.",
+      "Amphiptere (jungles): a small feather-winged serpent. Tame with tropical fish; it makes monsters near you glow.",
+      "Advancements: Dragon Kin (tame a wyvern, drake or amphiptere) and Wyrmslayer."
+     ]
+    },
+    {
+     "version": "0.12.0",
+     "date": "2026-12-07",
+     "title": "A new Bestiary",
+     "new": [
+      "Pages fill in step by step: where a creature lives from the start, its nature once you've seen one, and how to befriend or handle it once you've tamed or defeated one.",
+      "\"Find nearest\" in the Bestiary points you to the closest creature of that kind you've already seen.",
+      "With Jade installed, looking at a creature shows its temperament and your bond (or whether a wild one trusts you); hold Shift for its needs and genes."
+     ],
+     "changed": [
+      "The Mythic Bestiary is now a proper guide: creatures sorted into Skies, Wild lands, Waters, Fire & Nether and Night & dark, with search and a turning preview.",
+      "Bestiary discoveries are now saved per player (start fresh: creatures you meet are added again)."
+     ]
+    },
+    {
+     "version": "0.11.1",
+     "date": "2026-12-07",
+     "changed": [
+      "Its changes now show in the \"What's new\" screen (part of Wildcore 0.13)."
+     ]
+    },
+    {
+     "version": "0.11.0",
+     "date": "2026-12-06",
+     "title": "Trust, bonds and guards",
+     "new": [
+      "Every creature has a temperament; babies inherit it.",
+      "Trust before taming: crouch near a wild creature, unarmed and in sight, for a few seconds before it takes food from you.",
+      "Bonds: treats, baths and time together (riding counts double). A close bond slowly heals your creature near you and makes mounts up to 15% faster.",
+      "Guard duty: use a stick on your creature to set or clear a guard post.",
+      "More accurate hitboxes on big creatures."
+     ],
+     "fixed": [
+      "Kelpies, bunyips and krakens no longer drown; selkies come up for air.",
+      "Natural spawns are capped so one area doesn't fill up."
+     ]
+    },
+    {
+     "version": "0.10.0",
+     "date": "2026-12-06",
+     "title": "Food chain and weather",
+     "new": [
+      "Sneak and right-click your creature with an empty hand to see its health, needs and genes.",
+      "Prey runs from hungry hunters; griffins hunt jackalopes.",
+      "Fire creatures get out of the rain; the rest shelter from thunderstorms."
+     ]
+    },
+    {
+     "version": "0.9.0",
+     "date": "2026-12-05",
+     "title": "Breeding and daily needs",
+     "new": [
+      "Tamed pairs breed; the young inherit genes, skin and their parent's owner.",
+      "Creatures eat, drink and scavenge dropped food."
+     ]
+    }
+   ]
+  },
+  "nova": {
+   "name": "Nova",
+   "version": "0.2.0",
+   "entries": [
+    {
+     "version": "0.2.0",
+     "date": "2026-12-07",
+     "title": "Aegis Projector",
+     "new": [
+      "Aegis Projector: a powered shield that stops arrows, explosions and monster hits within 12 blocks and pushes monsters out.",
+      "Put it within 8 blocks of an Arcana Ley Ward to make an omni shield: bigger, stops magic and fire too, and costs half."
+     ]
+    },
+    {
+     "version": "0.1.1",
+     "date": "2026-12-07",
+     "fixed": [
+      "Works without FTB Quests: the Reborn Energy library now comes inside the mod"
+     ]
+    },
+    {
+     "version": "0.1.0",
+     "date": "2026-12-07",
+     "title": "Power",
+     "new": [
+      "Power on Reborn Energy (E) - the same power Emberworks and other tech in the pack use.",
+      "Combustion Generator (coal, charcoal, or Ember Shards that burn twice as long), Battery Box, Copper Cable and the Electric Furnace (twice furnace speed).",
+      "Uranium ore deep underground; a Radioisotope Generator turns one uranium ingot into slow, steady power for twenty minutes - the first step toward reactors and rockets."
+     ]
+    }
+   ]
+  },
+  "prehistoricexpanded": {
+   "name": "Prehistoric Expanded (Prototype)",
+   "version": "0.61.0",
+   "entries": [
+    {
+     "version": "0.61.0",
+     "date": "2026-12-13",
+     "title": "Fish schools",
+     "new": [
+      "Small fish (Oreochima, Scaumenacia, Bananogmius, Stethacanthus) swim together in schools and scatter when a predator or player comes close."
+     ],
+     "changed": [
+      "These fish spawn in bigger groups."
+     ]
+    },
+    {
+     "version": "0.60.0",
+     "date": "2026-12-13",
+     "title": "Skeleton displays",
+     "new": [
+      "Skeleton Display: a stone plinth for identified fossils of one species - 3 for small animals, 5 medium, 8 large. Complete, it shows the mounted skeleton.",
+      "Sneak-use a skeleton display to turn it; breaking it gives every fossil back."
+     ]
+    },
+    {
+     "version": "0.59.0",
+     "date": "2026-12-13",
+     "title": "Park chain",
+     "new": [
+      "Fossil Cleaner: fossil deposits now give encased fossils - clean them before the analyzer",
+      "Electric Fence and Fence Charger: give the charger a redstone signal, then use it to pick Low, Medium or High; every touching fence shocks what walks into it",
+      "Attraction Sign: use a fossil, DNA sample or egg on it and it shows that animal's name and diet",
+      "Growth Enzyme: use it on a young animal to skip a quarter of its growing up"
+     ]
+    },
+    {
+     "version": "0.58.0",
+     "date": "2026-12-13",
+     "title": "Paleo Codex",
+     "new": [
+      "Paleo Codex (book + bone): every species in one guide - where it lives from the start, its age and nature once you've seen one, food and enclosure once you've studied one with the Field Guide or defeated one. Find nearest works for land animals"
+     ]
+    },
+    {
+     "version": "0.57.0",
+     "date": "2026-12-13",
+     "title": "A closer look",
+     "new": [
+      "With Jade installed, looking at a prehistoric animal shows its diet, whether it is wild or from a park, and if it guards a nest; hold shift for hunger, thirst and genes"
+     ]
+    },
+    {
+     "version": "0.56.1",
+     "date": "2026-12-07",
+     "changed": [
+      "Its changes now show in the \"What's new\" screen (part of Wildcore 0.13)."
+     ]
+    },
+    {
+     "version": "0.56.0",
+     "date": "2026-12-06",
+     "title": "Shared engine update",
+     "changed": [
+      "Nest guarding, population limits and surfacing for air now use Wildcore's shared code. Same behaviour."
+     ]
+    },
+    {
+     "version": "0.55.0",
+     "date": "2026-12-05",
+     "changed": [
+      "Grazing, browsing, drinking, returning to shore and genes moved to the shared Wildcore engine."
+     ]
+    }
+   ]
+  },
+  "remedy": {
+   "name": "Remedy",
+   "version": "0.2.0",
+   "entries": [
+    {
+     "version": "0.2.0",
+     "date": "2026-12-09",
+     "changed": [
+      "Bandages, splints and salves also heal a little and can be used whenever you're hurt, not only with their wound",
+      "Herbal salve slows the walking-dead infection (only a serum cures it)"
+     ],
+     "fixed": [
+      "Using a cure on a friend who doesn't need it now tells you so"
+     ]
+    },
+    {
+     "version": "0.1.0",
+     "date": "2026-12-07",
+     "title": "Wounds and cures",
+     "new": [
+      "Bleeding: blades, arrows and beast bites can open a wound that drains health until you bandage it.",
+      "Fractures: a bad fall can break a bone - slow, no sprinting - until you set it with a splint.",
+      "Infection: zombie bites can fester and get worse every two minutes; herbal salve cleans it.",
+      "Use a cure on a friend to treat them. The Physician's Handbook (book + bandage) explains it all."
+     ]
+    }
+   ]
+  },
+  "runecraft": {
+   "name": "Runecraft",
+   "version": "0.3.0",
+   "entries": [
+    {
+     "version": "0.3.0",
+     "date": "2026-12-13",
+     "title": "The Old Tongue",
+     "new": [
+      "24 words of the Old Tongue - learn them from Rune Stones in old chests, enchanted books read at the altar and Dragon Tablets",
+      "Lexicon of the Old Tongue (book + lapis + cobblestone): every word you know and the runes it is part of"
+     ],
+     "changed": [
+      "Strong runes need their words at the altar: level III and up, treasure runes like Mending, and the top level of great runes adds a power word"
+     ]
+    },
+    {
+     "version": "0.2.0",
+     "date": "2026-12-13",
+     "title": "Runelore",
+     "new": [
+      "Learning and inscribing runes now levels Mastery's Runelore skill."
+     ]
+    },
+    {
+     "version": "0.1.0",
+     "date": "2026-12-07",
+     "title": "Runes",
+     "new": [
+      "Rune Altar (obsidian, a book, diamonds): hold an item, use the altar, and pick the enchantment and level you want - a fixed cost in levels and lapis, no random rolls.",
+      "Learn runes from Rune Scrolls found in dungeon, temple, mansion, city and delve chests - or use an enchanted book on the altar to learn what it holds.",
+      "The old enchanting table falls silent (config/runecraft.json can turn it back on)."
+     ]
+    }
+   ]
+  },
+  "wildcore": {
+   "name": "Wildcore",
+   "version": "0.33.0",
+   "entries": [
+    {
+     "version": "0.33.0",
+     "date": "2026-12-14",
+     "title": "Companion jobs",
+     "new": [
+      "Companions learn jobs as they level: a trick (level 1), fetch (3) - brings you items lying around, herd (5) - drives stray animals to you, track (7) - sniffs out the nearest monster and tells you where it is, and a 9-slot pack (9) that stays with its spirit"
+     ],
+     "changed": [
+      "The companion screen has a Jobs row; locked jobs show the level they need"
+     ]
+    },
+    {
+     "version": "0.32.0",
+     "date": "2026-12-14",
+     "title": "Field Journal and companions",
+     "new": [
+      "Field Journal: one book for every creature in the pack - spot one through a spyglass, keep looking for three seconds to study it (or tame one). Craft it from a book, a feather and leather",
+      "Companions: your tamed animals gain levels from fights, with skill points for health, attack, speed or armour",
+      "Companion Whistle (bone, iron nugget, string): right-click your companion for its screen (level, points, follow / stay / guard); sneak-use to call them all to you",
+      "When a companion falls you get its spirit - use it on a block with a golden apple to bring it back, levels and all"
+     ]
+    },
+    {
+     "version": "0.31.0",
+     "date": "2026-12-14",
+     "title": "Shapes and selves",
+     "new": [
+      "Forms can have coats: a wolf, cat, fox or parrot takes on a colour that suits you",
+      "Spider forms climb walls; parrot and chicken forms flap their wings",
+      "Shared traits and the Self page: race, class, skills, path, spells and forms in one place"
+     ],
+     "changed": [
+      "Armour does nothing in a form until Shifting 20"
+     ]
+    },
+    {
+     "version": "0.30.0",
+     "date": "2026-12-14",
+     "title": "Creature forms",
+     "new": [
+      "Players can now take the shape of creatures (used by Kindred's spirit creatures): you look like the creature, are its size, and move and fight like it",
+      "Flying forms fly, water forms swim fast and breathe underwater, cats / foxes / bats see in the dark",
+      "In a form you have no hands: no items (food is fine); very low health forces you back"
+     ]
+    },
+    {
+     "version": "0.29.0",
+     "date": "2026-12-14",
+     "title": "Skill levels for other mods",
+     "new": [
+      "Other mods can now check a single skill's level (used by Alembic's serum paths)"
+     ]
+    },
+    {
+     "version": "0.28.0",
+     "date": "2026-12-13",
+     "title": "Mod settings",
+     "new": [
+      "Mod settings screen: every m3rge mod's settings in one place, with the same look. Open it from Options -> \"m3rge mods\" or /m3rge config."
+     ]
+    },
+    {
+     "version": "0.27.0",
+     "date": "2026-12-13",
+     "title": "Player power",
+     "new": [
+      "Hostile mobs near you now grow tougher as you do: more health and damage the stronger your gear, levels and boosts, and the farther from spawn (Nether and End harder). Rare elites give extra XP.",
+      "/wildcore power shows your power and what mobs around you scale to. Settings: config/wildcore-difficulty.properties."
+     ]
+    },
+    {
+     "version": "0.26.0",
+     "date": "2026-12-13",
+     "title": "Fish schools",
+     "new": [
+      "Schooling fish: fish of one kind swim together as a loose school and dart away from predators and players."
+     ]
+    },
+    {
+     "version": "0.25.0",
+     "date": "2026-12-13",
+     "title": "Guides that can be themed",
+     "new": [
+      "Guide screens can now have their own look, locked tabs, a status line, extra buttons and 'where it lives' lines - the Dragon Eye now uses this screen"
+     ]
+    },
+    {
+     "version": "0.24.0",
+     "date": "2026-12-13",
+     "title": "Treats",
+     "new": [
+      "Meaty, Leafy and Shimmer Treats: the right one tames a wild creature at once and heals and bonds your own (wolves and cats like Meaty, horses and parrots Leafy)"
+     ]
+    },
+    {
+     "version": "0.23.0",
+     "date": "2026-12-13",
+     "title": "Sounds and sights",
+     "new": [
+      "Walking through grass, flowers or leaves rustles, shallow water splashes, and metal armour clinks",
+      "Fireflies on warm summer nights over grass",
+      "Flocks of birds sometimes cross the sky on clear days",
+      "Damage numbers float up from creatures near you (red: hurt, green: healed)",
+      "Soulstone (amethyst around an ender pearl): right-click your own tamed creature to carry it with you, right-click the ground to let it out",
+      "Switch any of these off with /m3rge ambience <setting> off"
+     ]
+    },
+    {
+     "version": "0.22.0",
+     "date": "2026-12-13",
+     "new": [
+      "The Soulprint: every player now has leanings (fierce, cunning, wise, sea, sky, flame, shadow...) built from race, class, skills, magic and where you spend your time. See yours with /soul. Later it decides your spirit creature and what comes easy to you."
+     ]
+    },
+    {
+     "version": "0.21.0",
+     "date": "2026-12-09",
+     "changed": [
+      "Tricks (ground and air) ease in and out; Spin, Bow, Rear Up, Roll Over, Shake and Hop have new, longer, smoother moves"
+     ]
+    },
+    {
+     "version": "0.20.0",
+     "date": "2026-12-08",
+     "title": "The Chronicle of Myrrhaven",
+     "new": [
+      "The Chronicle of Myrrhaven: one lore book for the whole world, with a chapter from every m3rge mod you have installed. You get it when you first join (or craft a book with a gold nugget, or type /chronicle)",
+      "Chapters only mention other mods' places and peoples when those mods are installed"
+     ]
+    },
+    {
+     "version": "0.19.0",
+     "date": "2026-12-07",
+     "title": "Shields",
+     "new": [
+      "Shared shields: magic shields (Arcana's Ley Ward) and tech shields (Nova's Aegis Projector) protect everyone inside - and a ward and a projector side by side form an omni shield that stops almost everything"
+     ]
+    },
+    {
+     "version": "0.18.1",
+     "date": "2026-12-07",
+     "fixed": [
+      "What's new screen: the mod list scrolls (it ran off the screen), and both sides have scroll bars you can drag"
+     ]
+    },
+    {
+     "version": "0.18.0",
+     "date": "2026-12-07",
+     "title": "Races groundwork",
+     "changed": [
+      "Behind the scenes: mods can now speed up or slow down skill XP (used by races)."
+     ]
+    },
+    {
+     "version": "0.17.0",
+     "date": "2026-12-07",
+     "new": [
+      "Wallet hook: an economy mod (Bazaar) provides the purse, so other mods (delves) can pay coins without depending on it."
+     ]
+    },
+    {
+     "version": "0.16.0",
+     "date": "2026-12-07",
+     "new": [
+      "Levels hook: mods with their own levels (Mastery) report a player's total, so delves can scale with how strong you are."
+     ]
+    },
+    {
+     "version": "0.15.0",
+     "date": "2026-12-07",
+     "new": [
+      "A shared party hook: our mods can tell who is in your party (shared XP, no friendly fire) without needing the party mod."
+     ]
+    },
+    {
+     "version": "0.14.0",
+     "date": "2026-12-07",
+     "new": [
+      "A shared skill-XP hook: our mods can report what you did (riding, taming, fighting...) to the skills mod."
+     ]
+    },
+    {
+     "version": "0.13.0",
+     "date": "2026-12-07",
+     "title": "Shared screens and guides",
+     "new": [
+      "Wildcore now also holds the shared pieces every m3rge mod uses: the \"What's new\" screen, the LAN version check and the guide engine (they were the separate m3rge core mod - one jar fewer to install).",
+      "The \"What's new\" screen opens once after any m3rge mod updates; reopen it with the title-screen button or /m3rge changelog.",
+      "Joining a LAN world tells you in chat if any of your m3rge mods differ from the host's versions.",
+      "A shared guide engine: entries fill in as you discover them (hidden, seen, known), with categories, search, a turning preview and \"Find nearest\". Discoveries are saved per player."
+     ]
+    },
+    {
+     "version": "0.12.2",
+     "date": "2026-12-07",
+     "changed": [
+      "Its changes now show in the \"What's new\" screen (part of Wildcore 0.13)."
+     ]
+    },
+    {
+     "version": "0.12.1",
+     "date": "2026-12-07",
+     "title": "Lighter herds",
+     "changed": [
+      "Creatures walking with their family, mate or pack plan a new route only when their partner has actually moved, which saves server time with big herds."
+     ]
+    },
+    {
+     "version": "0.12.0",
+     "date": "2026-12-06",
+     "title": "Trust, bonds and guards",
+     "new": [
+      "Shared temperament (bold / skittish, gentle / fierce...), trust-before-taming, bonds, guard posts, nest guarding, spawn caps and better breathing for sea creatures: used by Berk, Mythic Wilds and Prehistoric Expanded.",
+      "More accurate hitboxes on big creatures (head, neck, body and tail)."
+     ]
+    },
+    {
+     "version": "0.11.0",
+     "date": "2026-12-06",
+     "title": "Weather and genes",
+     "new": [
+      "Creatures can inherit genes (health, speed, strength) and look for shelter in bad weather."
+     ]
+    }
+   ]
+  },
+  "wildlands": {
+   "name": "Wildlands",
+   "version": "0.8.0",
+   "entries": [
+    {
+     "version": "0.8.0",
+     "date": "2026-12-13",
+     "new": [
+      "Landmark trees: the World Tree (a 200-block giant, very rare) and the Elder Grove (a huge old dark-oak stand) now grow in forests."
+     ]
+    },
+    {
+     "version": "0.7.0",
+     "date": "2026-12-13",
+     "title": "More hand-built trees",
+     "new": [
+      "Birch forests, cherry groves, savannas and wooded badlands now grow hand-built trees too (Woodlands) - new chunks only",
+      "185 more trees in all, so oak and spruce forests look less alike"
+     ]
+    },
+    {
+     "version": "0.6.0",
+     "date": "2026-12-09",
+     "fixed": [
+      "Trees no longer grow in or beside rivers, lakes and the sea, or hang off cliffs and steep slopes",
+      "Tree trunks are never propped down through water"
+     ]
+    },
+    {
+     "version": "0.5.0",
+     "date": "2026-12-08",
+     "title": "Ten new lands",
+     "new": [
+      "Ten new biomes (TerraBiomes): Maple Forest, Alpine Meadow, Grassland, Fire Swamp, Ice Swamp, Mountain Ruins, Twilight Forest, Snowy Forest, Snowy Dark Forest, Tropical Rainforest - new chunks only"
+     ]
+    },
+    {
+     "version": "0.4.0",
+     "date": "2026-12-08",
+     "title": "Hand-built trees",
+     "new": [
+      "Forests, taigas, plains, meadows and Emberglade now grow hand-built trees (124 of them, from tree packs) instead of vanilla ones - new chunks only",
+      "Old taigas get giant conifers; young spruces and oaks still grow beneath the big trees",
+      "Config: config/wildlands.properties - schematic_trees=false brings the vanilla trees back"
+     ]
+    },
+    {
+     "version": "0.3.0",
+     "date": "2026-12-08",
+     "title": "Lands grown together",
+     "new": [
+      "Each place's plants and stone now drift into the lands around it: myrrhbloom and Emberglade trees in forests and plains, webs in dark forests, ash spikes in deserts and badlands, rocks in the cold north",
+      "Walking into one of these places fills in its page in the Chronicle"
+     ],
+     "changed": [
+      "New names: Emberglade, the Myrrh Fields (myrrhbloom), Hollowmead, Gloamwood, the Cinderwaste and the Greywold"
+     ]
+    },
+    {
+     "version": "0.2.0",
+     "date": "2026-12-08",
+     "title": "Middle-earth and Skyrim",
+     "new": [
+      "The Shire: green rolling plains with meadow flowers, pumpkins and big oaks with bees (villages too)",
+      "Mirkwood: a darker, web-strung dark forest full of spiders",
+      "Mordor: ash wastes of blackstone and basalt spikes, lava lakes and falling ash, where it never rains",
+      "Skyrim Tundra: cold tan grassland with lone spruces, mossy boulders and purple mountain flowers"
+     ]
+    },
+    {
+     "version": "0.1.1",
+     "date": "2026-12-07",
+     "changed": [
+      "Amber and scarlet leaves are now vanilla's own leaves, recoloured and slightly reshaped (and they follow your resource pack)"
+     ]
+    },
+    {
+     "version": "0.1.0",
+     "date": "2026-12-07",
+     "title": "New lands",
+     "new": [
+      "Autumn Forest: woods of amber and scarlet trees (in place of some forests in new chunks).",
+      "Lavender Fields: open plains covered in lavender (make purple dye from it).",
+      "Limestone underground everywhere, with polished limestone and limestone bricks."
+     ]
+    }
+   ]
+  }
+ }
+}
